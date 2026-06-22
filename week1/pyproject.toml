@@ -1,0 +1,17 @@
+[project]
+name = "week1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gitsource>=0.0.5",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "minsearch>=0.1.1",
+    "openai>=2.43.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.32.5",
+    "sqlitesearch>=0.1.1",
+    "toyaikit>=0.0.11",
+]
