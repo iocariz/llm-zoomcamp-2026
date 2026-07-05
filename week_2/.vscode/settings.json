@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "/Users/inigo_ocariz/src/.venv/bin/python",
+  "python.venvPath": "/Users/inigo_ocariz/src",
+  "jupyter.kernels.filter": []
+}
