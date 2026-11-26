@@ -1,0 +1,859 @@
+{
+  "controles": {
+    "Solicitudes": 60000,
+    "Aprobadas": 43878,
+    "Filas de resultados recibidas": 31551,
+    "Duplicados exactos en resultados": 24,
+    "Solicitudes con claves en conflicto": 6,
+    "Resultados huérfanos": 5,
+    "Fechas de formalización incoherentes": 7,
+    "Indicador formalizada corregido": 10,
+    "Formalizadas utilizables": 31503,
+    "Formalizadas con 12 meses observados": 23689,
+    "De ellas, grupo test del piloto": 260,
+    "Impagos 12m en formalizadas maduras": 1134
+  },
+  "discriminacion": [
+    {
+      "segmento": "Global",
+      "operaciones": 23429,
+      "impagos": 1087,
+      "gini": 0.46332487762167074,
+      "ks": 0.3470494265897612
+    },
+    {
+      "segmento": "canal = broker",
+      "operaciones": 3842,
+      "impagos": 250,
+      "gini": 0.4461002227171491,
+      "ks": 0.3374543429844098
+    },
+    {
+      "segmento": "canal = punto_venta",
+      "operaciones": 9030,
+      "impagos": 389,
+      "gini": 0.4661967561238063,
+      "ks": 0.362040954390633
+    },
+    {
+      "segmento": "canal = web",
+      "operaciones": 10557,
+      "impagos": 448,
+      "gini": 0.45659763930302555,
+      "ks": 0.3474361601401862
+    },
+    {
+      "segmento": "producto = auto",
+      "operaciones": 7332,
+      "impagos": 317,
+      "gini": 0.49933918080004314,
+      "ks": 0.38403016519355765
+    },
+    {
+      "segmento": "producto = prestamo_personal",
+      "operaciones": 11582,
+      "impagos": 519,
+      "gini": 0.4468628351513497,
+      "ks": 0.3342024143733116
+    },
+    {
+      "segmento": "producto = revolving",
+      "operaciones": 4515,
+      "impagos": 251,
+      "gini": 0.4344862575962567,
+      "ks": 0.32030414925663203
+    },
+    {
+      "segmento": "semestre = 2024-S1",
+      "operaciones": 7733,
+      "impagos": 333,
+      "gini": 0.5023001379758136,
+      "ks": 0.3861411411411411
+    },
+    {
+      "segmento": "semestre = 2024-S2",
+      "operaciones": 7321,
+      "impagos": 325,
+      "gini": 0.4219853102871971,
+      "ks": 0.33856357478998983
+    },
+    {
+      "segmento": "semestre = 2025-S1",
+      "operaciones": 8375,
+      "impagos": 429,
+      "gini": 0.4625907275038914,
+      "ks": 0.34619931624713896
+    }
+  ],
+  "calibracion_por_tramo": [
+    {
+      "tramo": "[560, 580)",
+      "operaciones": 2749.0,
+      "impagos": 337.0,
+      "pd_modelo": 0.11888384867224444,
+      "tasa_observada": 0.12259003273917789,
+      "ratio_obs_esp": 1.0311748324799879,
+      "p_valor_binomial": 0.5361700874729366
+    },
+    {
+      "tramo": "[580, 600)",
+      "operaciones": 3100.0,
+      "impagos": 257.0,
+      "pd_modelo": 0.08216838709677418,
+      "tasa_observada": 0.08290322580645161,
+      "ratio_obs_esp": 1.0089430830474009,
+      "p_valor_binomial": 0.870119791748817
+    },
+    {
+      "tramo": "[600, 620)",
+      "operaciones": 3466.0,
+      "impagos": 194.0,
+      "pd_modelo": 0.055904327755337574,
+      "tasa_observada": 0.05597230236583958,
+      "ratio_obs_esp": 1.0012159096304583,
+      "p_valor_binomial": 0.9705089592825327
+    },
+    {
+      "tramo": "[620, 640)",
+      "operaciones": 3554.0,
+      "impagos": 135.0,
+      "pd_modelo": 0.03770016882386044,
+      "tasa_observada": 0.037985368598761955,
+      "ratio_obs_esp": 1.007564946890132,
+      "p_valor_binomial": 0.9297862855562784
+    },
+    {
+      "tramo": "[640, 660)",
+      "operaciones": 3070.0,
+      "impagos": 88.0,
+      "pd_modelo": 0.025276840390879476,
+      "tasa_observada": 0.028664495114006514,
+      "ratio_obs_esp": 1.1340220799253609,
+      "p_valor_binomial": 0.22712175083355865
+    },
+    {
+      "tramo": "[660, 680)",
+      "operaciones": 2596.0,
+      "impagos": 44.0,
+      "pd_modelo": 0.016892912172573188,
+      "tasa_observada": 0.01694915254237288,
+      "ratio_obs_esp": 1.0033292288046702,
+      "p_valor_binomial": 0.9392894869802735
+    },
+    {
+      "tramo": "[680, 720)",
+      "operaciones": 3155.0,
+      "impagos": 23.0,
+      "pd_modelo": 0.00972339144215531,
+      "tasa_observada": 0.007290015847860539,
+      "ratio_obs_esp": 0.7497400357919373,
+      "p_valor_binomial": 0.2025608862038749
+    },
+    {
+      "tramo": "[720, 851)",
+      "operaciones": 1739.0,
+      "impagos": 9.0,
+      "pd_modelo": 0.00370316273720529,
+      "tasa_observada": 0.005175388154111558,
+      "ratio_obs_esp": 1.3975589304015652,
+      "p_valor_binomial": 0.316592003979381
+    }
+  ],
+  "calibracion_canal_periodo": [
+    {
+      "canal": "broker",
+      "periodo": "2024",
+      "operaciones": 2125.0,
+      "impagos": 102.0,
+      "pd_modelo": 0.051582494117647065,
+      "tasa_observada": 0.048,
+      "ratio_obs_esp": 0.9305482571378524,
+      "p_valor_binomial": 0.4922258021838956
+    },
+    {
+      "canal": "broker",
+      "periodo": "2025-S1",
+      "operaciones": 1717.0,
+      "impagos": 148.0,
+      "pd_modelo": 0.052843098427489806,
+      "tasa_observada": 0.08619685497961561,
+      "ratio_obs_esp": 1.6311847250572018,
+      "p_valor_binomial": 1.1935362764535155e-08
+    },
+    {
+      "canal": "punto_venta",
+      "periodo": "2024",
+      "operaciones": 6153.0,
+      "impagos": 270.0,
+      "pd_modelo": 0.04301469202015277,
+      "tasa_observada": 0.04388103364212579,
+      "ratio_obs_esp": 1.0201405980442015,
+      "p_valor_binomial": 0.7296101369458763
+    },
+    {
+      "canal": "punto_venta",
+      "periodo": "2025-S1",
+      "operaciones": 2877.0,
+      "impagos": 119.0,
+      "pd_modelo": 0.043807820646506776,
+      "tasa_observada": 0.0413625304136253,
+      "ratio_obs_esp": 0.9441814224767545,
+      "p_valor_binomial": 0.5537726682841004
+    },
+    {
+      "canal": "web",
+      "periodo": "2024",
+      "operaciones": 6776.0,
+      "impagos": 286.0,
+      "pd_modelo": 0.045153468122786304,
+      "tasa_observada": 0.04220779220779221,
+      "ratio_obs_esp": 0.93476301959832,
+      "p_valor_binomial": 0.2538585049280385
+    },
+    {
+      "canal": "web",
+      "periodo": "2025-S1",
+      "operaciones": 3781.0,
+      "impagos": 162.0,
+      "pd_modelo": 0.04518558582385612,
+      "tasa_observada": 0.042845807987304946,
+      "ratio_obs_esp": 0.948218490611759,
+      "p_valor_binomial": 0.5308992850146316
+    }
+  ],
+  "calibracion_tramo_periodo": [
+    {
+      "tramo": "[560, 580)",
+      "periodo": "2024",
+      "operaciones": 1737.0,
+      "impagos": 195.0,
+      "pd_modelo": 0.11872251007484168,
+      "tasa_observada": 0.11226252158894647,
+      "ratio_obs_esp": 0.9455875007879897,
+      "p_valor_binomial": 0.435937379380956
+    },
+    {
+      "tramo": "[560, 580)",
+      "periodo": "2025-S1",
+      "operaciones": 1012.0,
+      "impagos": 142.0,
+      "pd_modelo": 0.11916077075098815,
+      "tasa_observada": 0.14031620553359683,
+      "ratio_obs_esp": 1.1775369079041749,
+      "p_valor_binomial": 0.04143581959949488
+    },
+    {
+      "tramo": "[580, 600)",
+      "periodo": "2024",
+      "operaciones": 1950.0,
+      "impagos": 167.0,
+      "pd_modelo": 0.08212851282051283,
+      "tasa_observada": 0.08564102564102564,
+      "ratio_obs_esp": 1.0427684941548767,
+      "p_valor_binomial": 0.5636509964276695
+    },
+    {
+      "tramo": "[580, 600)",
+      "periodo": "2025-S1",
+      "operaciones": 1150.0,
+      "impagos": 90.0,
+      "pd_modelo": 0.082236,
+      "tasa_observada": 0.0782608695652174,
+      "ratio_obs_esp": 0.9516619189310934,
+      "p_valor_binomial": 0.6676548457753813
+    },
+    {
+      "tramo": "[600, 620)",
+      "periodo": "2024",
+      "operaciones": 2232.0,
+      "impagos": 118.0,
+      "pd_modelo": 0.05591890681003585,
+      "tasa_observada": 0.0528673835125448,
+      "ratio_obs_esp": 0.9454294893879545,
+      "p_valor_binomial": 0.5802424270698507
+    },
+    {
+      "tramo": "[600, 620)",
+      "periodo": "2025-S1",
+      "operaciones": 1234.0,
+      "impagos": 76.0,
+      "pd_modelo": 0.05587795786061588,
+      "tasa_observada": 0.06158833063209076,
+      "ratio_obs_esp": 1.1021936554252583,
+      "p_valor_binomial": 0.38514736768688934
+    },
+    {
+      "tramo": "[620, 640)",
+      "periodo": "2024",
+      "operaciones": 2275.0,
+      "impagos": 74.0,
+      "pd_modelo": 0.03784272527472527,
+      "tasa_observada": 0.032527472527472526,
+      "ratio_obs_esp": 0.8595436055763472,
+      "p_valor_binomial": 0.20592829562217982
+    },
+    {
+      "tramo": "[620, 640)",
+      "periodo": "2025-S1",
+      "operaciones": 1279.0,
+      "impagos": 61.0,
+      "pd_modelo": 0.03744659890539484,
+      "tasa_observada": 0.04769351055512119,
+      "ratio_obs_esp": 1.27364064959849,
+      "p_valor_binomial": 0.05554262193461291
+    },
+    {
+      "tramo": "[640, 660)",
+      "periodo": "2024",
+      "operaciones": 1993.0,
+      "impagos": 55.0,
+      "pd_modelo": 0.02525137982940291,
+      "tasa_observada": 0.027596588058203714,
+      "ratio_obs_esp": 1.092874458530382,
+      "p_valor_binomial": 0.4754110945313944
+    },
+    {
+      "tramo": "[640, 660)",
+      "periodo": "2025-S1",
+      "operaciones": 1077.0,
+      "impagos": 33.0,
+      "pd_modelo": 0.025323955431754874,
+      "tasa_observada": 0.03064066852367688,
+      "ratio_obs_esp": 1.2099479722371937,
+      "p_valor_binomial": 0.28445609747853284
+    },
+    {
+      "tramo": "[660, 680)",
+      "periodo": "2024",
+      "operaciones": 1680.0,
+      "impagos": 28.0,
+      "pd_modelo": 0.016867202380952382,
+      "tasa_observada": 0.016666666666666666,
+      "ratio_obs_esp": 0.9881109083915318,
+      "p_valor_binomial": 1.0
+    },
+    {
+      "tramo": "[660, 680)",
+      "periodo": "2025-S1",
+      "operaciones": 916.0,
+      "impagos": 16.0,
+      "pd_modelo": 0.01694006550218341,
+      "tasa_observada": 0.017467248908296942,
+      "ratio_obs_esp": 1.0311205057646078,
+      "p_valor_binomial": 0.8976263745753008
+    },
+    {
+      "tramo": "[680, 720)",
+      "periodo": "2024",
+      "operaciones": 2053.0,
+      "impagos": 16.0,
+      "pd_modelo": 0.009761568436434487,
+      "tasa_observada": 0.007793472966390648,
+      "ratio_obs_esp": 0.7983832738704123,
+      "p_valor_binomial": 0.4314463321074855
+    },
+    {
+      "tramo": "[680, 720)",
+      "periodo": "2025-S1",
+      "operaciones": 1102.0,
+      "impagos": 7.0,
+      "pd_modelo": 0.009652268602540835,
+      "tasa_observada": 0.006352087114337568,
+      "ratio_obs_esp": 0.65809265944645,
+      "p_valor_binomial": 0.3521918986757058
+    },
+    {
+      "tramo": "[720, 851)",
+      "periodo": "2024",
+      "operaciones": 1134.0,
+      "impagos": 5.0,
+      "pd_modelo": 0.0037600529100529096,
+      "tasa_observada": 0.004409171075837742,
+      "ratio_obs_esp": 1.1726353807547083,
+      "p_valor_binomial": 0.6240540314542885
+    },
+    {
+      "tramo": "[720, 851)",
+      "periodo": "2025-S1",
+      "operaciones": 605.0,
+      "impagos": 4.0,
+      "pd_modelo": 0.0035965289256198346,
+      "tasa_observada": 0.006611570247933884,
+      "ratio_obs_esp": 1.8383197757249874,
+      "p_valor_binomial": 0.17563973800807886
+    }
+  ],
+  "psi_score": 0.0035954783024022465,
+  "psi_score_por_canal": {
+    "web": 0.00056428560468895,
+    "punto_venta": 0.006370624750409051,
+    "broker": 0.0026617107227760264
+  },
+  "psi_mix_canal": 0.22439485732815617,
+  "mix_canal": [
+    {
+      "canal": "web",
+      "referencia": 0.4494339098423283,
+      "reciente": 0.4481937276697102
+    },
+    {
+      "canal": "punto_venta",
+      "referencia": 0.3987636313120789,
+      "reciente": 0.22852983988355166
+    },
+    {
+      "canal": "broker",
+      "referencia": 0.15180245884559282,
+      "reciente": 0.32327643244673815
+    }
+  ],
+  "vintage_total": [
+    {
+      "trimestre": "2024Q1",
+      "3": 0.001601708489054992,
+      "6": 0.015216230646022424,
+      "9": 0.03230112119594234,
+      "12": 0.04351308061932728
+    },
+    {
+      "trimestre": "2024Q2",
+      "3": 0.0007524454477050414,
+      "6": 0.017055430147980936,
+      "9": 0.03310759969902182,
+      "12": 0.042638575369952345
+    },
+    {
+      "trimestre": "2024Q3",
+      "3": 0.002619324796274738,
+      "6": 0.017462165308498253,
+      "9": 0.03608847497089639,
+      "12": 0.046565774155995346
+    },
+    {
+      "trimestre": "2024Q4",
+      "3": 0.0023166023166023165,
+      "6": 0.014157014157014158,
+      "9": 0.03268983268983269,
+      "12": 0.04247104247104247
+    },
+    {
+      "trimestre": "2025Q1",
+      "3": 0.002736999253545658,
+      "6": 0.01766608609106743,
+      "9": 0.03806917143568052,
+      "12": 0.05100771336153272
+    },
+    {
+      "trimestre": "2025Q2",
+      "3": 0.0027548209366391185,
+      "6": 0.02157943067033976,
+      "9": 0.03994490358126722,
+      "12": 0.051423324150596875
+    },
+    {
+      "trimestre": "2025Q3",
+      "3": 0.000825536598789213,
+      "6": 0.01981287837094111,
+      "9": 0.045404512933406714,
+      "12": null
+    },
+    {
+      "trimestre": "2025Q4",
+      "3": 0.0023923444976076554,
+      "6": 0.021052631578947368,
+      "9": null,
+      "12": null
+    }
+  ],
+  "impago_6m_sin_grupo_test": {
+    "impago_6m_2024": 0.015942606616181746,
+    "impago_6m_2025": 0.020075359812218172,
+    "cambio_pp": 0.4132753196036426
+  },
+  "impago_6m_con_grupo_test": {
+    "impago_6m_2024": 0.015942606616181746,
+    "impago_6m_2025": 0.020730743510243784,
+    "cambio_pp": 0.47881368940620384
+  },
+  "descomposicion_tres_convenciones": [
+    {
+      "convencion": "Tasas iniciales como referencia",
+      "efecto_mix_pp": -0.056571018482504794,
+      "efecto_tasa_pp": 0.4698463380861476,
+      "tasa_broker_pp": 0.4483480068165385,
+      "tasa_punto_venta_pp": -0.09108941342242638,
+      "tasa_web_pp": 0.11258774469203546,
+      "cambio_total_pp": 0.4132753196036428
+    },
+    {
+      "convencion": "Tasas recientes como referencia",
+      "efecto_mix_pp": 0.18060712663251008,
+      "efecto_tasa_pp": 0.23266819297113267,
+      "tasa_broker_pp": 0.2478402376505056,
+      "tasa_punto_venta_pp": -0.1272656611872933,
+      "tasa_web_pp": 0.11209361650792037,
+      "cambio_total_pp": 0.4132753196036428
+    },
+    {
+      "convencion": "Reparto simétrico de la interacción",
+      "efecto_mix_pp": 0.06201805407500266,
+      "efecto_tasa_pp": 0.3512572655286402,
+      "tasa_broker_pp": 0.3480941222335221,
+      "tasa_punto_venta_pp": -0.10917753730485982,
+      "tasa_web_pp": 0.1123406805999779,
+      "cambio_total_pp": 0.4132753196036429
+    }
+  ],
+  "p_valor_deterioro_broker": 3.987725829467037e-05,
+  "tabla_tramos": [
+    {
+      "tramo": "[300, 520)",
+      "solicitudes": 4495,
+      "aprobacion": 0.0,
+      "operaciones": null,
+      "default_12m": null,
+      "margen_esperado": null,
+      "margen_proxy_impago_observado": null,
+      "margen_proxy_estres": null,
+      "margen_proxy_total": null,
+      "margen_proxy_acumulado": null
+    },
+    {
+      "tramo": "[520, 560)",
+      "solicitudes": 7535,
+      "aprobacion": 0.04844061048440611,
+      "operaciones": 260.0,
+      "default_12m": 0.18076923076923077,
+      "margen_esperado": 276.3183980603847,
+      "margen_proxy_impago_observado": 411.0198882653847,
+      "margen_proxy_estres": 204.19803524019238,
+      "margen_proxy_total": 106865.17094900002,
+      "margen_proxy_acumulado": 13664635.605496777
+    },
+    {
+      "tramo": "[560, 580)",
+      "solicitudes": 5871,
+      "aprobacion": 0.888264350195878,
+      "operaciones": 2749.0,
+      "default_12m": 0.12259003273917789,
+      "margen_esperado": 472.81570524427076,
+      "margen_proxy_impago_observado": 480.5828969416334,
+      "margen_proxy_estres": 338.1739945710259,
+      "margen_proxy_total": 1321122.3836925502,
+      "margen_proxy_acumulado": 13557770.434547776
+    },
+    {
+      "tramo": "[580, 600)",
+      "solicitudes": 6718,
+      "aprobacion": 0.8934206609109854,
+      "operaciones": 3100.0,
+      "default_12m": 0.08290322580645161,
+      "margen_esperado": 526.3816429494517,
+      "margen_proxy_impago_observado": 505.6345975488872,
+      "margen_proxy_estres": 412.44042600588716,
+      "margen_proxy_total": 1567467.2524015503,
+      "margen_proxy_acumulado": 12236648.050855227
+    },
+    {
+      "tramo": "[600, 620)",
+      "solicitudes": 7260,
+      "aprobacion": 0.9006887052341598,
+      "operaciones": 3466.0,
+      "default_12m": 0.05597230236583958,
+      "margen_esperado": 558.227088705518,
+      "margen_proxy_impago_observado": 541.3885756104228,
+      "margen_proxy_estres": 481.42872529409993,
+      "margen_proxy_total": 1876452.8030657254,
+      "margen_proxy_acumulado": 10669180.798453676
+    },
+    {
+      "tramo": "[620, 640)",
+      "solicitudes": 7077,
+      "aprobacion": 0.9057510244453865,
+      "operaciones": 3554.0,
+      "default_12m": 0.037985368598761955,
+      "margen_esperado": 588.6802858236002,
+      "margen_proxy_impago_observado": 590.3033946321399,
+      "margen_proxy_estres": 555.1999121693023,
+      "margen_proxy_total": 2097938.264522625,
+      "margen_proxy_acumulado": 8792727.99538795
+    },
+    {
+      "tramo": "[640, 660)",
+      "solicitudes": 6196,
+      "aprobacion": 0.9110716591349257,
+      "operaciones": 3070.0,
+      "default_12m": 0.028664495114006514,
+      "margen_esperado": 607.6970191885424,
+      "margen_proxy_impago_observado": 589.0588987173535,
+      "margen_proxy_estres": 562.624611420049,
+      "margen_proxy_total": 1808410.8190622753,
+      "margen_proxy_acumulado": 6694789.730865326
+    },
+    {
+      "tramo": "[660, 680)",
+      "solicitudes": 5122,
+      "aprobacion": 0.9160484185864897,
+      "operaciones": 2596.0,
+      "default_12m": 0.01694915254237288,
+      "margen_esperado": 631.6032984218028,
+      "margen_proxy_impago_observado": 625.0809492717451,
+      "margen_proxy_estres": 609.8830085268298,
+      "margen_proxy_total": 1622710.1443094502,
+      "margen_proxy_acumulado": 4886378.911803051
+    },
+    {
+      "tramo": "[680, 720)",
+      "solicitudes": 6316,
+      "aprobacion": 0.925427485750475,
+      "operaciones": 3155.0,
+      "default_12m": 0.007290015847860539,
+      "margen_esperado": 656.6755039778607,
+      "margen_proxy_impago_observado": 664.3135200292394,
+      "margen_proxy_estres": 657.1684766722981,
+      "margen_proxy_total": 2095909.1556922502,
+      "margen_proxy_acumulado": 3263668.7674936005
+    },
+    {
+      "tramo": "[720, 851)",
+      "solicitudes": 3410,
+      "aprobacion": 0.9281524926686217,
+      "operaciones": 1739.0,
+      "default_12m": 0.005175388154111558,
+      "margen_esperado": 680.4823171850489,
+      "margen_proxy_impago_observado": 671.5121401962912,
+      "margen_proxy_estres": 667.1147240086832,
+      "margen_proxy_total": 1167759.6118013503,
+      "margen_proxy_acumulado": 1167759.6118013503
+    }
+  ],
+  "factor_impago_24m_sobre_12m": 1.5795795795795795,
+  "piloto": {
+    "operaciones_test": 260,
+    "impagos": 47,
+    "tasa_observada": 0.18076923076923077,
+    "ic95_wilson": [
+      0.13875047793720166,
+      0.23208380738710324
+    ],
+    "pd_modelo": 0.19561653846153845,
+    "p_valor_binomial": 0.584816552572011,
+    "margenes_media_ic95": {
+      "margen_esperado": [
+        276.31839806038465,
+        203.56986111029283,
+        349.06693501047647
+      ],
+      "margen_proxy_impago_observado": [
+        411.0198882653847,
+        155.93507384398282,
+        666.1047026867866
+      ],
+      "margen_proxy_estres": [
+        204.19803524019238,
+        -118.18094256745644,
+        526.5770130478412
+      ]
+    },
+    "operaciones_necesarias_5pp": 411.8864266691387,
+    "personal_y_auto": {
+      "operaciones": 188,
+      "impagos": 33,
+      "tasa_observada": 0.17553191489361702,
+      "ic95_wilson": [
+        0.12780627747480672,
+        0.23625193627122149
+      ],
+      "pd_modelo": 0.1952973404255319,
+      "margenes_media_ic95": {
+        "margen_proxy_impago_observado": [
+          541.8110907289895,
+          194.15331340018133,
+          889.4688680577976
+        ],
+        "margen_proxy_estres": [
+          284.49440241196817,
+          -156.62501299470023,
+          725.6138178186366
+        ]
+      }
+    }
+  },
+  "broker_cociente_tasas_obs_esp": 1.6311847250572018,
+  "broker_razon_odds_agregada": 1.6907228635584548,
+  "politicas_analisis": [
+    {
+      "politica": "A",
+      "solicitudes": 16092,
+      "aprobadas": 11667,
+      "aprobacion": 0.7250186428038777,
+      "produccion_esperada_eur": 76129920.0,
+      "impagos_esperados_12m": 392.43924,
+      "impagos_esperados_12m_recal": 448.52229120386016,
+      "margen_base_eur": 5238110.52144,
+      "margen_recal_eur": 4921551.426711806,
+      "margen_sensibilidad_eur": 2646320.8574724863,
+      "aprobacion_sobre_A": 1.0,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "B",
+      "solicitudes": 16092,
+      "aprobadas": 10887,
+      "aprobacion": 0.6765473527218494,
+      "produccion_esperada_eur": 71463600.0,
+      "impagos_esperados_12m": 335.30472,
+      "impagos_esperados_12m_recal": 358.5195674468749,
+      "margen_base_eur": 4926442.98546,
+      "margen_recal_eur": 4788985.618116521,
+      "margen_sensibilidad_eur": 2981929.227672656,
+      "aprobacion_sobre_A": 0.9331447672923631,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "C",
+      "solicitudes": 16092,
+      "aprobadas": 12212,
+      "aprobacion": 0.7588864031817052,
+      "produccion_esperada_eur": 79908696.0,
+      "impagos_esperados_12m": 469.37750399999993,
+      "impagos_esperados_12m_recal": 525.4605552038602,
+      "margen_base_eur": 5431050.22644,
+      "margen_recal_eur": 5114491.131711806,
+      "margen_sensibilidad_eur": 2334641.6305279224,
+      "aprobacion_sobre_A": 1.0467129510585411,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "D",
+      "solicitudes": 16092,
+      "aprobadas": 11432,
+      "aprobacion": 0.7104151130996769,
+      "produccion_esperada_eur": 75242376.0,
+      "impagos_esperados_12m": 412.242984,
+      "impagos_esperados_12m_recal": 435.45783144687493,
+      "margen_base_eur": 5119382.69046,
+      "margen_recal_eur": 4981925.323116521,
+      "margen_sensibilidad_eur": 2670250.0007280926,
+      "aprobacion_sobre_A": 0.9798577183509042,
+      "cumple_restriccion": true
+    }
+  ],
+  "politicas_demanda_posterior": [
+    {
+      "politica": "A",
+      "solicitudes": 15114,
+      "aprobadas": 10893,
+      "aprobacion": 0.7207225089321159,
+      "produccion_esperada_eur": 71461872.0,
+      "impagos_esperados_12m": 368.02267199999994,
+      "impagos_esperados_12m_recal": 443.2670054325456,
+      "margen_base_eur": 4929301.283760001,
+      "margen_recal_eur": 4503107.944795885,
+      "margen_sensibilidad_eur": 2269544.893859216,
+      "aprobacion_sobre_A": 1.0,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "B",
+      "solicitudes": 15114,
+      "aprobadas": 9838,
+      "aprobacion": 0.6509196771205504,
+      "produccion_esperada_eur": 65015784.0,
+      "impagos_esperados_12m": 292.77302399999996,
+      "impagos_esperados_12m_recal": 324.50463590010776,
+      "margen_base_eur": 4523858.6086800005,
+      "margen_recal_eur": 4337002.564778219,
+      "margen_sensibilidad_eur": 2715128.3852570755,
+      "aprobacion_sobre_A": 0.9031488111631323,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "C",
+      "solicitudes": 15114,
+      "aprobadas": 11422,
+      "aprobacion": 0.7557231705703321,
+      "produccion_esperada_eur": 75343680.0,
+      "impagos_esperados_12m": 441.334584,
+      "impagos_esperados_12m_recal": 516.5789174325455,
+      "margen_base_eur": 5158249.106400001,
+      "margen_recal_eur": 4732055.767435884,
+      "margen_sensibilidad_eur": 1976141.657613975,
+      "aprobacion_sobre_A": 1.0485632975305241,
+      "cumple_restriccion": true
+    },
+    {
+      "politica": "D",
+      "solicitudes": 15114,
+      "aprobadas": 10367,
+      "aprobacion": 0.6859203387587667,
+      "produccion_esperada_eur": 68897592.0,
+      "impagos_esperados_12m": 366.08493599999997,
+      "impagos_esperados_12m_recal": 397.8165479001077,
+      "margen_base_eur": 4752806.43132,
+      "margen_recal_eur": 4565950.387418218,
+      "margen_sensibilidad_eur": 2421725.149011834,
+      "aprobacion_sobre_A": 0.9517121086936565,
+      "cumple_restriccion": true
+    }
+  ],
+  "politica_mayor_margen_analisis": {
+    "base": "C",
+    "broker_recalibrado": "C",
+    "sensibilidad": "B"
+  },
+  "politica_mayor_margen_demanda_posterior": {
+    "base": "C",
+    "broker_recalibrado": "C",
+    "sensibilidad": "B"
+  },
+  "swap_sets_analisis": [
+    {
+      "politica": "B",
+      "grupo": "swap-out",
+      "solicitudes": 780,
+      "pd_modelo": 0.10173525641025641,
+      "pd_recal": 0.16026126025104218,
+      "margen_base_eur": 311667.53598000004,
+      "margen_recal_eur": 132565.80859528444,
+      "margen_sensibilidad_eur": -335608.3702001702
+    },
+    {
+      "politica": "C",
+      "grupo": "swap-in",
+      "solicitudes": 545,
+      "pd_modelo": 0.19607100917431192,
+      "pd_recal": 0.19607100917431192,
+      "margen_base_eur": 192939.70500000005,
+      "margen_recal_eur": 192939.70500000005,
+      "margen_sensibilidad_eur": -311679.22694456356
+    },
+    {
+      "politica": "D",
+      "grupo": "swap-in",
+      "solicitudes": 545,
+      "pd_modelo": 0.19607100917431192,
+      "pd_recal": 0.19607100917431192,
+      "margen_base_eur": 192939.70500000005,
+      "margen_recal_eur": 192939.70500000005,
+      "margen_sensibilidad_eur": -311679.22694456356
+    },
+    {
+      "politica": "D",
+      "grupo": "swap-out",
+      "solicitudes": 780,
+      "pd_modelo": 0.10173525641025641,
+      "pd_recal": 0.16026126025104218,
+      "margen_base_eur": 311667.53598000004,
+      "margen_recal_eur": 132565.80859528444,
+      "margen_sensibilidad_eur": -335608.3702001702
+    }
+  ],
+  "evidencia_swap_out_B": {
+    "operaciones": 549,
+    "default_12m": 0.15664845173041894,
+    "pd_modelo": 0.1019264116575592,
+    "margen_proxy_impago_observado_medio": 359.258379285246,
+    "margen_proxy_estres_medio": 175.18321747887074
+  }
+}
